@@ -1,6 +1,5 @@
 # WORDLEBOT
-A WORDLE BOT THAT HAS A ~3.0 GUESS YIELD
-
+A Wordle Bot With an Extraordinary Guess Yield. 
 
 ⭐**Goal:** 
 
